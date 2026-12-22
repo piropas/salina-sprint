@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12262a">
+  <title>Salina Sprint</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="circuit.js"></script>
+  <script defer src="audio.js"></script>
+  <script defer src="race.js"></script>
+  <script defer src="paint.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <canvas id="rally" width="1120" height="480" tabindex="0" aria-label="Salina Sprint race display"></canvas>
+    <button id="menu-race" type="button" aria-label="Vai in griglia"></button>
+    <div id="actions">
+      <button id="race" type="button">Vai in griglia <kbd>↵</kbd></button>
+      <button id="sound" type="button" aria-pressed="false">Audio spento</button>
+    </div>
+    <p id="controls"><b>↑ ↓</b> Accelera / frena <span><b>← →</b> Sterza</span> <span><b>Shift</b> Derapa</span> <span><b>Space</b> Usa oggetto</span> <span><b>Esc</b> Pausa</span></p>
+    <output id="announce" aria-live="polite"></output>
+  </main>
+</body>
+</html>
